@@ -210,13 +210,7 @@ focus_areas:
 
 If something I've built, researched, broken, rebuilt or open-sourced helped you:
 
-<div align="center">
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com)
-
-</div>
-
-No guarantees the coffee produces better code.
 
 Historically, it mostly produces:
 
