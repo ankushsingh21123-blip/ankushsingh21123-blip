@@ -54,9 +54,9 @@ We're tackling foundational questions in the era of autonomous software:
         ┌───────────────────────────────────────────────────┐
         │            VERIFIABLE INTELLIGENCE LAYER          │
         │                                                   │
-        │  🔐 Policy Governance     🧠 Semantic Memory      │
-        │  📊 Trust & Risk Scoring  🛡️ Tool Verification     │
-        │  ⚡ Sub-second Inference   📜 Audit Proof Ledger   │
+        │  🔐 Policy Governance     🧠 Semantic Memory     │
+        │  📊 Trust & Risk Scoring  🛡️ Tool Verification   │
+        │  ⚡ Sub-second Inference   📜 Audit Proof Ledger │
         └─────────────────────────┬─────────────────────────┘
                                   │
                                   ▼
