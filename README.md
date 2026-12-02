@@ -4,7 +4,7 @@
 
 ### AI Builder • Systems Architect • Scaler School of Technology & BITS Pilani
 
-**Engineering autonomous multi-agent systems, and high-impact digital platforms.**
+**Engineering autonomous multi-agent systems, AI governance, and high-impact digital platforms.**
 
 <br/>
 
@@ -52,8 +52,11 @@ We're tackling foundational questions in the era of autonomous software:
                                   │
                                   ▼
         ┌───────────────────────────────────────────────────┐
-        │            INTELLIGENCE LAYER                     │
-        │                                                   │   │
+        │            VERIFIABLE INTELLIGENCE LAYER          │
+        │                                                   │
+        │  🔐 Policy Governance     🧠 Semantic Memory      │
+        │  📊 Trust & Risk Scoring  🛡️ Tool Verification     │
+        │  ⚡ Sub-second Inference   📜 Audit Proof Ledger   │
         └─────────────────────────┬─────────────────────────┘
                                   │
                                   ▼
@@ -99,7 +102,7 @@ Real-time visual computation lab for multi-variable calculus, Fourier transforms
 Design framework and theme engine that refuses to look AI-generated, featuring fifty distinct material systems, real typography, and contrast verification.  
 🔗 **Live Application:** [hallmark-design.netlify.app](https://hallmark-design.netlify.app)
 
-### 🚁 AXIL — Drone Mapping & Digital Twins
+### 🚁 Axon — Drone Mapping & Digital Twins
 **Autonomous Photogrammetry & Structural Inspection**  
 Combines drone flight automation, autonomous computer vision, and dense 3D point cloud reconstruction to identify structural anomalies and infrastructure degradation in real time.
 
@@ -131,6 +134,7 @@ A localized commerce ecosystem bridging high-density neighborhood retail with on
 focus_areas:
   - Autonomous Multi-Agent Systems
   - Agentic AI Tool Calling & Kernel Design
+  - AI Risk Quantification & Trust Benchmarks
   - Real-Time Computer Vision & Edge Photogrammetry
   - Hyperlocal Commerce & On-Demand Routing
   - Distributed Backend Microservices
@@ -258,6 +262,10 @@ class Ankush:
 ---
 
 <div align="center">
+
+# Where intelligence meets execution.
+
+### Building toward a world where autonomous systems operate with verifiable trust, speed, and real-world impact.
 
 <br/>
 
