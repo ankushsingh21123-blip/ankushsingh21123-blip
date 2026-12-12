@@ -6,7 +6,7 @@
 
 I’m Ankush Singh, also known as Lucky. I study how much an AI agent’s mistakes can cost and build tools for neighbourhood commerce.
 
-[casano.in/founder](https://casano.in/founder) · [SCOR AI](https://scorai.casano.in/) · [Casano](https://casano.in) · [X](https://x.com/ankush_sin62125) · [ankush@casano.in](mailto:ankush@casano.in)
+[ankushsingh21123-blip.github.io](https://ankushsingh21123-blip.github.io/) · [casano.in/founder](https://casano.in/founder) · [SCOR AI](https://scorai.casano.in/) · [Casano](https://casano.in) · [X](https://x.com/ankush_sin62125) · [ankush@casano.in](mailto:ankush@casano.in)
 
 </div>
 
@@ -55,4 +55,4 @@ TypeScript · React · Next.js · Node · Python · FastAPI · PostgreSQL · Tai
 
 ---
 
-Student at **BITS Pilani** and **Scaler School of Technology** · [LinkedIn](https://www.linkedin.com/in/ankush-singh-8b43b3388/)
+B.Tech Computer Science student at **BITS Pilani** and **Scaler School of Technology** · [LinkedIn](https://www.linkedin.com/in/ankush-singh-8b43b3388/)
