@@ -4,7 +4,7 @@
 
 ### Founder & CEO, SCOR AI and Casano
 
-I’m Ankush Singh, also known as Lucky. I study how much an AI agent’s mistakes can cost and build tools for neighbourhood commerce.
+I’m Ankush Singh, also known as Lucky. I work between Bengaluru and Hyderabad. I build AI evaluation tools and study how much an AI agent’s mistakes can cost.
 
 [ankushsingh21123-blip.github.io](https://ankushsingh21123-blip.github.io/) · [casano.in/founder](https://casano.in/founder) · [SCOR AI](https://scorai.casano.in/) · [Casano](https://casano.in) · [X](https://x.com/ankush_sin62125) · [ankush@casano.in](mailto:ankush@casano.in)
 
@@ -16,7 +16,7 @@ I’m Ankush Singh, also known as Lucky. I study how much an AI agent’s mistak
 
 **[SCOR AI](https://scorai.casano.in/home/)** helps a team describe one decision an AI agent can make, model its financial impact and keep the assumptions beside the result. [Try the studio](https://scorai.casano.in/studio/) or [read the method](https://scorai.casano.in/methodology/).
 
-**[Casano](https://casano.in/)** is a neighbourhood shopping prototype for India. Browse six departments and save a sample basket locally. [How I removed two mobile loading delays](https://casano.in/journal).
+**[Casano](https://casano.in/)** is a local fashion marketplace I’m building with Piyush Yadav. We’re starting in Bengaluru 560100 with shop-owned stock and a 10-minute doorstep trial. [Check availability](https://casano.in/availability) · [How I removed two mobile loading delays](https://casano.in/journal).
 
 ## Research notes
 
