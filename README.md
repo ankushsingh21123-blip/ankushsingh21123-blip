@@ -22,7 +22,7 @@ I’m Ankush Singh, also known as Lucky. I study how much an AI agent’s mistak
 
 **[What can a 1% refund error rate hide?](https://scorai.casano.in/field-notes/)** In 10,000 synthetic refunds, the same 100 mistakes cost between $2,000 and $200,000 depending on which amounts were affected. This is a simulation with explicit assumptions.
 
-[Python source](https://scorai.casano.in/assets/refund_exposure.py) · [27 test cases (CSV)](https://scorai.casano.in/assets/refund_results.csv)
+[Interactive experiment](https://scorai.casano.in/field-notes/#experiment) · [Code and tests](research/refund-exposure/) · [27 test cases (CSV)](https://scorai.casano.in/assets/refund_results.csv)
 
 ## Selected work
 
