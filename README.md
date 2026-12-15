@@ -6,7 +6,7 @@
 
 I’m Ankush, also known as Lucky. I work between Bengaluru and Hyderabad. I build tools to measure what happens when AI agents make mistakes.
 
-[Interactive portfolio](https://ankushsingh21123-blip.github.io/fieldwork/) · [Writing and projects](https://ankushsingh21123-blip.github.io/) · [casano.in/founder](https://casano.in/founder) · [SCOR AI](https://scorai.casano.in/) · [Casano](https://casano.in) · [X](https://x.com/ankush_sin62125) · [ankush@casano.in](mailto:ankush@casano.in)
+[Interactive portfolio](https://ankushsingh21123-blip.github.io/fieldwork/) · [Writing and projects](https://ankushsingh21123-blip.github.io/fieldwork/) · [casano.in/founder](https://casano.in/founder) · [SCOR AI](https://scorai.casano.in/) · [Casano](https://casano.in) · [X](https://x.com/ankush_sin62125) · [ankush@casano.in](mailto:ankush@casano.in)
 
 </div>
 
