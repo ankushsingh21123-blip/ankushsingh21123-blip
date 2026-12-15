@@ -3,7 +3,7 @@
 
 # Ankush Singh
 
-### Applied AI engineer · Founder of SCOR AI · Co-founder of Casano
+### Applied AI engineer · · Co-founder of Casano
 
 I’m Ankush, also known as Lucky. I work between Bengaluru and Hyderabad. I build tools to measure what happens when AI agents make mistakes.
 
