@@ -1,7 +1,9 @@
 
 <div align="center">
 
-# Ankush Singh
+# Ankush Singh Rajput
+
+Also spelled **Ankush Singh Rajpoot**. [Biography and public profiles](https://ankushsingh21123-blip.github.io/PeronalPortfolio/ankush-singh-rajput.html).
 
 ### Applied AI engineer · · Co-founder of Casano
 
