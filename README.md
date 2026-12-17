@@ -1,35 +1,23 @@
-
-<div align="center">
-
 # Ankush Singh Rajput
 
-Also spelled **Ankush Singh Rajpoot**. [Biography and public profiles](https://ankushsingh21123-blip.github.io/PeronalPortfolio/ankush-singh-rajput.html).
+I’m Ankush, also known as Lucky. I build software for neighbourhood shops and the people who buy from them. I study computer science at BITS Pilani and Scaler School of Technology.
 
-### Applied AI engineer · · Co-founder of Casano
+Piyush Yadav and I co-founded **[Casano](https://casano.in/)**. We’re starting in Bengaluru’s 560100 area. Pick clothes from a nearby shop, try them at your door for 10 minutes and pay for the pieces you keep plus delivery. [Check availability](https://casano.in/availability) · [Why our mobile storefront made shoppers wait twice](https://casano.in/journal)
 
-I’m Ankush, also known as Lucky. I work between Bengaluru and Hyderabad. I build tools to measure what happens when AI agents make mistakes.
+## Try a project
 
-[Interactive portfolio](https://ankushsingh21123-blip.github.io/fieldwork/) · [Writing and projects](https://ankushsingh21123-blip.github.io/) · [casano.in/founder](https://casano.in/founder) [Casano](https://casano.in) · [X](https://x.com/ankush_sin62125) · [ankush@casano.in](mailto:ankush@casano.in)
+| Project | What you can do |
+| --- | --- |
+| [FitRoute](https://github.com/ankushsingh21123-blip/fitroute) | [Run a model in your browser](https://ankushsingh21123-blip.github.io/fitroute/) and see whether it recognises two ways of asking about a late order. |
+| [Piplet](https://github.com/ankushsingh21123-blip/personal-ai) | Keep a browser session open across assistant requests and [see how queued jobs retry after a dropped connection](https://github.com/ankushsingh21123-blip/personal-ai/blob/main/app/queue.js). |
+| [Dukaan Diary](https://github.com/ankushsingh21123-blip/dukaan-diary) | Make a bill, record *udhaar* (store credit) and check the day’s sales offline. |
+| [ShopInbox](https://github.com/ankushsingh21123-blip/shopinbox-agent) | [Try the inbox demo](https://ankushsingh21123-blip.github.io/shopinbox-agent/) to sort incoming orders and review a draft reply before approving it. |
+| [Messs](https://github.com/ankushsingh21123-blip/messs) | Log cafeteria entries and follow them on a live dashboard. |
 
-</div>
+## What I learned building FitRoute
 
----
+A simple TF-IDF classifier got all 576 synthetic requests right when only the product names changed. When both the product names and wording were new, it got 344 right. My fine-tuned MiniLM model got 434 right on that same test.
 
-## What I'm building
+[Read the experiment](https://github.com/ankushsingh21123-blip/fitroute/blob/84a37ba76af1c4b4081951d12e89b66032a4b692/PAPER.md) · [Check the predictions](https://github.com/ankushsingh21123-blip/fitroute/blob/84a37ba76af1c4b4081951d12e89b66032a4b692/results/predictions.csv)
 
-
-**[Casano](https://casano.in/)** is a local fashion marketplace I’m building with Piyush Yadav. We’re starting in Bengaluru 560100 with shop-owned stock and a 10-minute doorstep trial. [Check availability](https://casano.in/availability) · [How I removed two mobile loading delays](https://casano.in/journal).
-
-## Selected work
-
-| Repo | What it is |
-| --- | [messs](https://github.com/ankushsingh21123-blip/messs) | Cafeteria entry logging with face recognition
-
-## Stack
-
-Python · PyTorch · Hugging Face Transformers · Ollama · FastAPI · PostgreSQL · pgvector  
-TypeScript · React · Next.js · Node.js · Tailwind · Java · C++ · Playwright
-
----
-
-Computer Science student at **BITS Pilani** and **Scaler School of Technology** · [LinkedIn](https://www.linkedin.com/in/ankush-singh-8b43b3388/)
+[Get in touch](mailto:ankush@casano.in)
