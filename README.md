@@ -1,6 +1,18 @@
-# Ankush Singh Rajput
+# Ankush Singh
 
-I’m Ankush, also known as Lucky. I build software for neighbourhood shops and the people who buy from them. I study computer science at BITS Pilani and Scaler School of Technology.
+I build full-stack applications and tools for reviewing AI responses. I study computer science at BITS Pilani and Scaler School of Technology in Bengaluru.
+
+[Email](mailto:ankushsingh21123@gmail.com) - [Founder profile](https://casano.in/founder) | [GitHub projects](https://github.com/ankushsingh21123-blip?tab=repositories)
+
+## Engineering samples
+
+- [EvalTrack](https://github.com/ankushsingh21123-blip/evaltrack) - Score responses against a weighted rubric and compare two reviewers with Cohen's kappa.
+- [RoleProof Desk](https://github.com/ankushsingh21123-blip/roleproof-desk) - Create a ticket, change its status and reload the queue to check persistence. Includes Python API and Playwright tests.
+- [Semantic Support Atlas](https://github.com/ankushsingh21123-blip/rag-demo) - Trace a retrieved answer to a quoted passage using FastAPI and pgvector.
+
+- [SCOR AI](https://scorai.casano.in/) - Estimate annual loss from a scenario. For example, a 5% annual probability and $10,000 impact yield $500 in expected annual loss.
+
+## Local commerce
 
 Piyush Yadav and I co-founded **[Casano](https://casano.in/)**. We’re starting in Bengaluru’s 560100 area. We’re building a way to choose clothes from local shops, try them at your door for 10 minutes and pay for what you keep plus delivery. [Check availability](https://casano.in/availability) · [Why our mobile storefront made shoppers wait twice](https://casano.in/journal)
 
@@ -21,4 +33,4 @@ A simple TF-IDF classifier got all 576 synthetic requests right when only the pr
 
 [Read the experiment](https://github.com/ankushsingh21123-blip/fitroute/blob/84a37ba76af1c4b4081951d12e89b66032a4b692/PAPER.md) · [Check the predictions](https://github.com/ankushsingh21123-blip/fitroute/blob/84a37ba76af1c4b4081951d12e89b66032a4b692/results/predictions.csv)
 
-[Biography](https://ankushsingh21123-blip.github.io/PeronalPortfolio/ankush-singh-rajput.html) · [LinkedIn](https://www.linkedin.com/in/ankush-singh-8b43b3388/) · [Email](mailto:ankush@casano.in)
+[Biography](https://ankushsingh21123-blip.github.io/PeronalPortfolio/ankush-singh-rajput.html) · [LinkedIn](https://www.linkedin.com/in/ankush-singh-8b43b3388/) · [Casano email](mailto:ankush@casano.in)
