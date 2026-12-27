@@ -18,6 +18,12 @@ Piyush Yadav and I co-founded **[Casano](https://casano.in/)**. We’re starting
 
 ## Try a project
 
+[Browse ten working demos](https://ankushsingh21123-blip.github.io/ankushsingh21123-blip/). Each has a short exercise and a link to the code.
+
+- [Try the merchant order desk](https://ankushsingh21123-blip.github.io/dunkandar/). Complete a fictional order, then replay it to check that the total stays the same.
+- [Plan a deadline](https://ankushsingh21123-blip.github.io/fomo/). Export open items to your calendar with a 30-minute reminder.
+- [Explore the QA results](https://ankushsingh21123-blip.github.io/qa-autopilot/). Compare a passing baseline with a flaky one and see when a score would be misleading.
+
 | Project | What you can do |
 | --- | --- |
 | [Reel Notebook](https://github.com/ankushsingh21123-blip/reel-notebook) | Turn saved Instagram links into a searchable PDF on your own computer. [Open the sample](https://ankushsingh21123-blip.github.io/reel-notebook/sample.pdf). |
@@ -25,7 +31,7 @@ Piyush Yadav and I co-founded **[Casano](https://casano.in/)**. We’re starting
 | [Piplet](https://github.com/ankushsingh21123-blip/personal-ai) | Keep a browser session open across assistant requests and [see how queued jobs retry after a dropped connection](https://github.com/ankushsingh21123-blip/personal-ai/blob/main/app/queue.js). |
 | [Dukaan Diary](https://github.com/ankushsingh21123-blip/dukaan-diary) | Make a bill, record *udhaar* (store credit) and check the day’s sales offline. |
 | [ShopInbox](https://github.com/ankushsingh21123-blip/shopinbox-agent) | [Try the inbox demo](https://ankushsingh21123-blip.github.io/shopinbox-agent/) to sort incoming orders and review a draft reply before approving it. |
-| [Messs](https://github.com/ankushsingh21123-blip/messs) | Log cafeteria entries and follow them on a live dashboard. |
+| [Messs](https://github.com/ankushsingh21123-blip/messs) | [Explore sample meal counts](https://ankushsingh21123-blip.github.io/messs/) and move the cutoff to see how the peak hour changes. |
 
 ## What I learned building FitRoute
 
