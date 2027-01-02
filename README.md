@@ -6,6 +6,7 @@ I build full-stack applications and tools for reviewing AI responses. I study co
 
 ## Engineering samples
 
+- [RouteWise](https://github.com/ankushsingh21123-blip/routewise) - Send a support message to one of 77 banking intents, and route anything under 0.70 confidence to a human instead of guessing. Flask API on PostgreSQL with a trained classifier, scored on a held-out split (0.91 macro-F1). [Live demo](https://routewise-coral-eight.vercel.app).
 - [EvalTrack](https://github.com/ankushsingh21123-blip/evaltrack) - Score responses against a weighted rubric and compare two reviewers with Cohen's kappa.
 - [RoleProof Desk](https://github.com/ankushsingh21123-blip/roleproof-desk) - Create a ticket, change its status and reload the queue to check persistence. Includes Python API and Playwright tests.
 - [Semantic Support Atlas](https://github.com/ankushsingh21123-blip/rag-demo) - Trace a retrieved answer to a quoted passage using FastAPI and pgvector.
@@ -18,7 +19,7 @@ Piyush Yadav and I co-founded **[Casano](https://casano.in/)**. We’re starting
 
 ## Try a project
 
-[Browse ten working demos](https://ankushsingh21123-blip.github.io/ankushsingh21123-blip/). Each has a short exercise and a link to the code.
+[Browse eleven working demos](https://ankushsingh21123-blip.github.io/ankushsingh21123-blip/). Each has a short exercise and a link to the code.
 
 - [Try the merchant order desk](https://ankushsingh21123-blip.github.io/dunkandar/). Complete a fictional order, then replay it to check that the total stays the same.
 - [Plan a deadline](https://ankushsingh21123-blip.github.io/fomo/). Export open items to your calendar with a 30-minute reminder.
